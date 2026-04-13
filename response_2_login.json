@@ -1,0 +1,11 @@
+{
+    "message": "Login successful!",
+    "user": {
+        "daily_calorie_goal": 2200.0,
+        "macro_ratio": "50:25:25",
+        "user_email": "swayam_test_1775589837@vit.edu",
+        "user_id": 16,
+        "username": "Swa_1775589837",
+        "variety_threshold": 5
+    }
+}
